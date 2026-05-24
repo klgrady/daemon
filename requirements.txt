@@ -1,0 +1,9 @@
+# Runtime dependencies are defined in pyproject.toml.
+# This file exists for convenience during development.
+#
+# Install everything (runtime + dev tools):
+#   pip install -e ".[dev]"
+#
+# Install runtime only:
+#   pip install -e .
+-e ".[dev]"

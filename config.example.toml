@@ -1,0 +1,30 @@
+# DAEMON Configuration
+# Copy this file to config.toml and edit to your preferences.
+# config.toml is gitignored -- your settings stay local.
+
+[daemon]
+# Which persona to use by default
+# Options: default, flo, vera, or any .toml file you've added to personas/
+persona = "default"
+
+# Ollama model to use
+# Run `ollama list` to see what you have available
+# Recommended: llama3.2 (good balance of quality and speed)
+# See docs/choosing-a-model.md for more options
+model = "llama3.2"
+
+[ollama]
+# Where Ollama is running
+# You probably don't need to change this
+host = "http://localhost:11434"
+
+# Request timeout in seconds
+# Increase if you're running a large model on slower hardware
+timeout = 60
+
+[conversation]
+# Whether to show a spinner while waiting for a response
+show_spinner = true
+
+# Stream the response token by token (true) or wait for the full response (false)
+stream = true
