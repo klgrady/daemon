@@ -52,10 +52,16 @@ source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### Pull a model
+### Ollama: 2 Options
+1. Do it yourself -- intall Ollama if you haven't already, and pull a model
 
 ```bash
 ollama pull llama3.2
+```
+2. Use the automated install
+
+```bash
+python scripts/setup-ollama.py
 ```
 
 > **New to this?** See [docs/choosing-a-model.md](docs/choosing-a-model.md) for a plain-English breakdown of your options and what runs well on different hardware.
@@ -140,9 +146,9 @@ See [docs/writing-a-persona.md](docs/writing-a-persona.md). Writing a persona is
 
 When you type something to DAEMON:
 
-1. Your message gets combined with the **ethical core prompt** and your chosen **persona profile** into a system prompt
-2. That combined prompt + your message gets sent to **Ollama running on your machine**
-3. Ollama runs your chosen open model (Llama, Mistral, etc.) locally -- no API keys, no cloud, no surveillance
+1. Your message is combined with the **ethical core prompt** and your chosen **persona profile** into a system prompt
+2. That combined prompt + your message is sent to **Ollama running on your machine**
+3. Ollama runs your chosen open model (Llama, Mistral, etc.) locally -- no API keys, no cloud, no data center wasting water and making a mess of someone's electrical grid
 4. The response streams back to your terminal
 
 That's it. There's no magic. The code is short enough to read in an afternoon.
@@ -172,10 +178,12 @@ First time contributing to open source? [docs/contributing.md](docs/contributing
 DAEMON exists because:
 
 - Local AI is better AI -- your data, your electricity
-- Open source is how we keep power and access distributed
+- Open source is how we keep power (people AND electricity) and access distributed
 - Teaching people to contribute to FOSS is a gift that compounds
-- A personal assistant should have *actual* values, not just vibes
-- It should also, occasionally, tell you to touch grass
+- We WANT contributions from underrepresented coders 
+- No, seriously, we'll take contributions from everyone, but we WANT contributions from the folks who don't feel comfortable, don't feel safe, don't feel welcome, or don't feel included elsewhere
+- A personal assistant should have *actual* values, not just lip service and half-assed (or, as in the case of some models, no-assed) guardrails
+- It should also, occasionally, tell you to touch grass, maybe with a touch of profanity, if that's how you roll
 
 ---
 

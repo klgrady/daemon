@@ -36,6 +36,7 @@ ollama list
 **Size:** ~2GB (3B) or ~5GB (8B)
 **Good for:** General conversation, reasoning, most tasks
 **Hardware:** Runs on most modern machines
+**Note:** Guardrails will resist snark and especially curse words
 
 ```bash
 ollama pull llama3.2
@@ -45,6 +46,7 @@ ollama pull llama3.2
 **Size:** ~43GB (70B)
 **Good for:** More nuanced reasoning, better at following complex instructions
 **Hardware:** Needs substantial RAM/VRAM -- probably skip this one on a laptop
+**Note:** Guardrails will resist snark and especially curse words
 
 ```bash
 ollama pull llama3.3
@@ -53,7 +55,7 @@ ollama pull llama3.3
 ### mistral
 **Size:** ~4GB
 **Good for:** Fast responses, lower hardware requirements
-**Hardware:** Good option if llama3.2 feels slow on your machine
+**Hardware:** Good option if llama3.2 feels slow on your machine, or if you want the Flo persona
 
 ```bash
 ollama pull mistral
